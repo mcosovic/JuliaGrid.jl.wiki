@@ -13,17 +13,17 @@ Bus data are located in `data.system.bus` with the structure:
 | --- | --- | --- | --- |
 | 1 | bus number | positive integer
 | 2 | bus type | pq(1), pv(2), slack(3)
-| 3  | demand | active power [MW]
-| 4  | demand | reactive power [MVAr] 
-| 5  | shunt conductance | MW
-| 6  | shunt susceptance | MVAr 
+| 3  | demand | active power | MW
+| 4  | demand | reactive power | MVAr 
+| 5  | shunt conductance | active power| MW
+| 6  | shunt susceptance | reactive power| MVAr 
 | 7 | area | positive integer 
-| 8  | initial voltage | p.u.
-| 9  | initial voltage | deg
-| 9  | base voltage | kV
-| 9  | loss zone| positive integer 
-| 9 | minimum voltage | per-unit 
-| 10 | maximum voltage|  per-unit 
+| 8  | initial voltage | magnitude | per-unit
+| 9  | initial voltage | angle | deg
+| 10  | base voltage | magnitude | kV
+| 11  | loss zone| positive integer 
+| 12 | minimum voltage | magnitude | per-unit 
+| 13 | maximum voltage | magnitude | per-unit 
 
 <br>
 </br>
