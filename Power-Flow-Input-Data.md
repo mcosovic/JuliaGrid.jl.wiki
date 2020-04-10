@@ -38,7 +38,7 @@ The generator data structure:
 | 4 | maximum generation| reactive power | MVAr 
 | 5 | minimum generation | reactive power | MVAr
 | 6 | voltage | magnitude | per-unit
-| 7 | base | Power | MVA
+| 7 | base | power | MVA
 | 8 | status | positive integer 
 | 9 | maximum generation | active power | MW
 | 10 | minimum generation | active power | MW 
