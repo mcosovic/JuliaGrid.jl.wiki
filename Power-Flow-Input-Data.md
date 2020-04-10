@@ -1,4 +1,4 @@
-The default input data is located in the **data** directory as the h5-file or xlsx-file, with variables bus, generator, branch, and basePower.  
+The default input data is located in the data directory as the **h5-file** or **xlsx-file**, with variables bus, generator, branch, and basePower.  
 
 The minimum amount of information within an instance of the data structure required to run the module requires a bus branch. 
 
@@ -9,18 +9,21 @@ First, the system base power is defined in (MVA) using `basePower`, and in the f
 
 Bus data are located in `data.system.bus` with the structure:
 
-| Column | Description | Unit
+| Column | Description | Type
 | --- | --- | --- |
-| 1 | bus number | Positive Integer
-| 2 | bus type | Positive Integer
-| 3  | initial voltage magnitude | per-unit 
-| 4  | initial voltage angle | degree 
-| 5 | load real power injection | MW 
-| 6 | load reactive power injection | MVAr 
-| 7 | shunt element (equivalent active power) | MW 
-| 8 | shunt element (equivalent reactive power)  | MVAr 
-| 9 | minimum voltage magnitude | per-unit 
-| 10 | maximum voltage magnitude |  per-unit 
+| 1 | bus number | positive integer
+| 2 | bus type | pq(1), pv(2), slack(3)
+| 3  | demand | Active Power [MW]
+| 4  | demand | MVAr 
+| 5  | shunt conductance | MW
+| 6  | shunt susceptance | MVAr 
+| 7 | area | positive integer 
+| 8  | initial voltage | p.u.
+| 9  | initial voltage | deg
+| 9  | base voltage | kV
+| 9  | loss zone| positive integer 
+| 9 | minimum voltage | per-unit 
+| 10 | maximum voltage|  per-unit 
 
 <br>
 </br>
