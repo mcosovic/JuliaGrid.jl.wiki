@@ -1,4 +1,4 @@
-The default input data is located in the data directory as the **h5-file** or **xlsx-file**, with variables bus, generator, branch, and basePower.  
+The default input data is located in the data directory as the **h5-file** or **xlsx-file**, with variables bus, generator, branch, and basePower. We are using the same data format as MATPOWER, with the exception of the first column in the branch data.
 
 The minimum amount of information within an instance of the data structure required to run the module requires a bus branch. 
 
@@ -57,44 +57,24 @@ The generator data structure:
 <br>
 </br>
 
-Transmission line data are located in `data.system.line` with the structure:
+The branch data structure:
 
-| Column | Description | Unit
-| --- | --- | --- |
-|1| from bus number| 
-|2| to bus number|
-|3| resistance| per-unit 
-|4| reactance| per-unit
-|5| total charging susceptance| per-unit
-|6| on/off status| 
-
-<br>
-</br>
-
-In-phase transformer data are located in `data.system.inTransformer` with the structure:
-
-| Column | Description | Unit
-| --- | --- | --- |
-|1| from bus number|
-|2| to bus number| 
-|3| resistance| per-unit 
-|4| reactance| per-unit
-|5| total charging susceptance| per-unit 
-|6| turns ratio| 
-|7| on/off status| 
+| Column | Description | Type | Unit
+| --- | --- | --- | --- |
+| 1 | branch number | positive integer 
+| 2 | from bus number | positive integer 
+| 3 | to bus number | positive integer 
+| 4 | series parameter | resistance | per-unit 
+| 5 | series parameter | reactance | per-unit 
+| 6 | charging parameter | susceptance | per-unit  
+| 7 | long term rate | power | MVA
+| 8 | short term rate | power | MVA
+| 9 | emergency rate | power | MVA 
+| 10 | transformer | turns ratio
+| 11 | transformer | shift angle | deg 
+| 12 | status| positive integer 
+| 13 | minimum voltage difference | angle | deg
+| 14 | maximum voltage difference | angle | deg
 
 <br>
 </br>
-
-Phase-shifting transformer data are located in `data.system.shiftTransformer` with the structure:
-
-| Column | Description | Unit
-| --- | --- | --- |
-|1| from bus number| 
-|2| to bus number|
-|3| resistance| per-unit  
-|4| reactance| per-unit  
-|5| total charging susceptance| per-unit  
-|6| turns ratio| 
-|7| shift angle| degree
-|8| on/off status|   
