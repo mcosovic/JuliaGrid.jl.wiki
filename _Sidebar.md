@@ -1,5 +1,5 @@
 # My menu
-* [MATGRID][home]
+* [JuliaGrid][home]
 * [Power Flow][PowerFlow]
   * [Input Data][PowerFlowInputs] 
   * [Run Settings][PowerFlowOptions]
