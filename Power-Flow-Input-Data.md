@@ -7,7 +7,7 @@ First, the system base power is defined in (MVA) using `basePower`, and in the f
 <br>
 </br>
 
-Bus data are located in `data.system.bus` with the structure:
+The bus data structure:
 
 | Column | Description | Type | Unit
 | --- | --- | --- | --- |
