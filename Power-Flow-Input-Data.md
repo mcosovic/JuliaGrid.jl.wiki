@@ -28,17 +28,31 @@ The bus data structure:
 <br>
 </br>
 
-Generator data are located in `data.system.generator` with the structure:
+The generator data structure:
 
-| Column | Description | Unit
-| --- | --- | --- |
-|1| bus number | 
-|2| real power injection| MW 
-|3| reactive power injection| MVAr 
-|4| minimum reactive power injection| MVAr 
-|5| maximum reactive power injection| MVAr 
-|6| voltage magnitude| per-unit 
-|7| on/off status| 
+| Column | Description | Type | Unit
+| --- | --- | --- | --- |
+| 1 | bus number | positive integer 
+| 2 | generation | active power | MW
+| 3 | generation | reactive power | MVAr
+| 4 | maximum generation| reactive power | MVAr 
+| 5 | minimum generation | reactive power | MVAr
+| 6 | voltage | magnitude | per-unit
+| 7 | base | Power | MVA
+| 8 | status | positive integer 
+| 9 | maximum generation | active power | MW
+| 10 | minimum generation | active power | MW 
+| 11 | lower of pq curve | active power | MW
+| 12 | upper of pq curve | active power | MW
+| 13 | minimum at pc1 | reactive power | MVAr
+| 14 | maximum at pc1 | reactive power | MVAr
+| 15 | minimum at pc2 | reactive power | MVAr
+| 16 | maximum at pc2 | reactive power | MVAr
+| 17 | ramp rate acg | active power per minut | MW/min
+| 18 | ramp rate 10 | active power | MW
+| 19 | ramp rate 30 | active power | MW
+| 20 | ramp rate Q | reactive power per minut | MVAr/min
+| 21 | area factor | positive integer 
 
 <br>
 </br>
