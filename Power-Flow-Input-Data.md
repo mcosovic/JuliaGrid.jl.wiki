@@ -10,7 +10,7 @@ First, the system base power is defined in (MVA) using `basePower`, and in the f
 Bus data are located in `data.system.bus` with the structure:
 
 | Column | Description | Type | Unit
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | 1 | bus number | positive integer
 | 2 | bus type | pq(1), pv(2), slack(3)
 | 3  | demand | active power [MW]
