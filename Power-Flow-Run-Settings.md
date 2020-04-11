@@ -40,8 +40,8 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'case14.h5'`| loads the power system data 
- |`'case14.xlsx'`| loads the power system data 
+  |`"case14.h5"`| loads the power system data 
+ |`"case14.xlsx"`| loads the power system data 
 
 <br>
 </br>
@@ -49,11 +49,11 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'nr'`| runs the AC power flow analysis using Newton-Raphson algorithm
-  |`'gs'`| runs the AC power flow analysis using Gauss-Seidel algorithm
-  |`'dnr'`| runs the AC power flow analysis using decoupled Newton-Raphson algorithm
-  |`'fdnr'`| runs the AC power flow analysis using fast decoupled Newton-Raphson algorithm 
-  |`'dc'`| runs the DC power flow analysis
+  |`"nr"`| runs the AC power flow analysis using Newton-Raphson algorithm
+  |`"gs"`| runs the AC power flow analysis using Gauss-Seidel algorithm
+  |`"fnrxb"`| runs the AC power flow analysis using XB fast decoupled Newton-Raphson algorithm 
+  |`"fnrxb"`| runs the AC power flow analysis using BX fast decoupled Newton-Raphson algorithm 
+  |`"dc"`| runs the DC power flow analysis
  
 <br>
 </br>
