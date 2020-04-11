@@ -98,6 +98,4 @@ METHOD
 
 ### Flowchart
 The power flow flowchart depicts the algorithm process according to user settings.
-<p align="center">
 <img src="https://github.com/mcosovic/JuliaGrid/blob/master/src/doc/powerflow_chart.svg" width="600">
-</p>
