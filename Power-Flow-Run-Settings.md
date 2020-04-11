@@ -51,18 +51,17 @@ METHOD
   | --- | --- |
   |`"nr"`| runs the AC power flow analysis using Newton-Raphson algorithm
   |`"gs"`| runs the AC power flow analysis using Gauss-Seidel algorithm
-  |`"fnrxb"`| runs the AC power flow analysis using XB fast decoupled Newton-Raphson algorithm 
-  |`"fnrxb"`| runs the AC power flow analysis using BX fast decoupled Newton-Raphson algorithm 
+  |`"fnrxb"`| runs the AC power flow analysis using XB fast Newton-Raphson algorithm 
+  |`"fnrxb"`| runs the AC power flow analysis using BX fast Newton-Raphson algorithm 
   |`"dc"`| runs the DC power flow analysis
  
 <br>
 </br>
- LIMITS
+ REACTIVE
 
   | Command | Description 
   | --- | --- |
-  |`'reactive'`| forces reactive power constraints
-  |`'voltage'`| forces voltage magnitude constraints 
+  |`"reactive"`| forces reactive power constraints
 
 <br>
 </br>
