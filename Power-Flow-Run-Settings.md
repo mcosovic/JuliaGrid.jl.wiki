@@ -33,6 +33,7 @@ runpf("case14.h5", "gs", "main"; max = 10, stop = 1.0e-8, reactive = 1);
 runpf("case14.h5", "dc", "main"; solve = "lu", save = "D:/case14results.xlsx");
 ```
 
+
 ### Input Variable Number of Arguments:
 
 </br>
@@ -55,6 +56,7 @@ METHOD
   |`"fnrxb"`| runs the AC power flow analysis using BX fast Newton-Raphson algorithm 
   |`"dc"`| runs the DC power flow analysis
  
+
 ### Input Keyword Arguments:
 </br>
  DISPLAY
