@@ -61,7 +61,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`"reactive"`| forces reactive power constraints
+  |`reactive = value`| forces reactive power constraints <br>  `value = 0 or value = 1, default setting: 0`
 
 <br>
 </br>
