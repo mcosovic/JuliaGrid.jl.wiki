@@ -79,7 +79,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`stop = value`| specifies the stopping criteria for the AC power flow <br> `value = 0 or value = 1, default setting: 1.0e-8`
+  |`stop = value`| specifies the stopping criteria for the AC power flow <br> `default setting: 1.0e-8`
 
 
 <br>
