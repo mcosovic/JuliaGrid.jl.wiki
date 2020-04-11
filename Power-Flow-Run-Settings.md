@@ -57,8 +57,6 @@ METHOD
   |`"dc"`| runs the DC power flow analysis
  
 <br>
-
-### Input Keyword Arguments:
 </br>
  DISPLAY
 
@@ -68,6 +66,10 @@ METHOD
   |`"flow"`| shows power flow data display
   |`"generator"`| shows generator data display
 
+ 
+<br>
+
+### Input Keyword Arguments:
 <br>
 </br>
  MAX
