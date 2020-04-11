@@ -11,7 +11,7 @@ The software package, inter alia, includes:
  - optimal PMU placement,
  - bad data processing.
 
-### Modules
+### Functions
 
 There are three main functions:
  - **Power Flow** - using the executive function `runpf` runs the AC and DC power flow analysis;
