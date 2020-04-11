@@ -65,11 +65,11 @@ METHOD
 
 <br>
 </br>
- ATTACH
+ MAX
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| specifies the maximum number of iterations x for the AC power flow <br>  `value = x, default setting: 500`
+  |`max = value`| specifies the maximum number of iterations x for the AC power flow <br>  `value = x, default setting: 100`
 
 
 <br>
@@ -78,8 +78,9 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'main'`| shows main bus data display
-  |`'flow'`| shows power flow data display
+  |`"main"`| shows main bus data display
+  |`"flow"`| shows power flow data display
+  |`"generator"`| shows generator data display
 
 <br>
 </br>
