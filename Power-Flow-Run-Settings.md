@@ -4,21 +4,18 @@ The power flow settings should be given as input arguments of the function `runp
 ```
 runpf(DATA, METHOD);
 runpf(DATA, METHOD, DISPLAY);
-runpf(DATA, METHOD, DISPLAY; MAX, STOP);
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE);
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE);
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE, SAVE);
+runpf(DATA, METHOD, DISPLAY; ACCONTROL);
+runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE);
+runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE, SAVE);
 ```
 
 ### Description:
 ```
 runpf(DATA, METHOD) computes power flow problem
 runpf(DATA, METHOD, DISPLAY) shows results in the terminal
-runpf(DATA, METHOD, DISPLAY; MAX) sets the maximum number of iterations
-runpf(DATA, METHOD, DISPLAY; MAX, STOP) sets the stopping criteria
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE) sets the reactive power constraints
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE) sets the methods of solving
-runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE, SAVE) exports results
+runpf(DATA, METHOD, DISPLAY; ACCONTROL) sets variables for the AC power flow
+runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE) sets the linear system solver 
+runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE, SAVE) exports results
 ```
 
 ### Output:
@@ -73,27 +70,12 @@ METHOD
 
 ### Input Keyword Arguments:
 </br>
- MAX
+ ACCONTROL
 
   | Command | Description 
   | --- | --- |
   |`max = value`| specifies the maximum number of iterations for the AC power flow <br>  `default setting: 100`
-
-<br>
-</br>
- STOP
-
-  | Command | Description 
-  | --- | --- |
   |`stop = value`| specifies the stopping criteria for the AC power flow <br> `default setting: 1.0e-8`
-
-
-<br>
-</br>
- REACTIVE
-
-  | Command | Description 
-  | --- | --- |
   |`reactive = 1`| forces reactive power constraints <br>  `default setting: 0`
 
 <br>
