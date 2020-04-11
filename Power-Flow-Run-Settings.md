@@ -27,7 +27,7 @@ bus, branch, generator = runpf(...) returns results of the power flow analysis
 ```
 runpf("case14.h5", "nr", "main", "flow", "generator");
 runpf("case14.xlsx", "nr", "main"; max = 10, stop = 1.0e-8);
-runpf("case14.h5", "gs", "main"; max = 10, stop = 1.0e-8, reactive = 1);
+runpf("case14.h5", "gs", "main"; max = 500, stop = 1.0e-8, reactive = 1);
 runpf("case14.h5", "dc", "main"; solve = "lu", save = "D:/case14results.xlsx");
 ```
 
