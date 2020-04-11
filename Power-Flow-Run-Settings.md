@@ -13,7 +13,7 @@ runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE, SAVE);
 ### Description:
 ```
 runpf(DATA, METHOD) computes power flow problem
-runpf(DATA, METHOD, DISPLAY) shows results in terminal
+runpf(DATA, METHOD, DISPLAY) shows results in the terminal
 runpf(DATA, METHOD, DISPLAY; MAX) sets the maximum number of iterations
 runpf(DATA, METHOD, DISPLAY; MAX, STOP) sets the stopping criteria
 runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE) sets the methods of solving
@@ -40,7 +40,8 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| loads the power system data <br> (first input argument in the `runpf` function) 
+  |`'case14.h5'`| loads the power system data 
+ |`'case14.xlsx'`| loads the power system data 
 
 <br>
 </br>
