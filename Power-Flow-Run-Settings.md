@@ -88,7 +88,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`reactive = value`| forces reactive power constraints <br>  `value = 0 or value = 1, default setting: 0`
+  |`reactive = 1`| forces reactive power constraints <br>  `default setting: 0`
 
 <br>
 </br>
@@ -96,16 +96,16 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`solve = "mldivide"`| shows main bus data display
-  |`solve = "lu"`| shows power flow data display
+  |`solve = "mldivide"`| mldivide linear system solver
+  |`solve = "lu"`| LU linear system solver
 
 <br>
 </br>
- EXPORT
+ SAVE
 
   | Command | Description 
   | --- | --- |
-  |`'save'`| saves data display
+  |`save = "path"`| saves results
 
 
 ### Flowchart
