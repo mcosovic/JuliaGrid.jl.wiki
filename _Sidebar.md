@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [JuliaGrid][home]
 * [Power Flow][PowerFlow]
   * [Input Data][PowerFlowInputs] 
