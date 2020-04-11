@@ -56,6 +56,7 @@ METHOD
   |`"fnrxb"`| runs the AC power flow analysis using BX fast Newton-Raphson algorithm 
   |`"dc"`| runs the DC power flow analysis
  
+<br>
 
 ### Input Keyword Arguments:
 </br>
