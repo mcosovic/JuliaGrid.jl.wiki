@@ -1,4 +1,4 @@
-<a href="#"><img align="right" width="135" src="https://raw.githubusercontent.com/mcosovic/JuliaGrid/master/src/doc/logo_julia.png" /></a>
+<a href="#"><img align="right" width="135" src="https://raw.githubusercontent.com/mcosovic/JuliaGrid/master/doc/logo_julia.png" /></a>
 JuliaGrid is an easy-to-use simulation tool for researchers and educators provided as a Julia package, with source code released under MIT License. JuliaGrid is inspired by Matpower and allows a variety of display and manipulation options.
 
 The software package, inter alia, includes:
