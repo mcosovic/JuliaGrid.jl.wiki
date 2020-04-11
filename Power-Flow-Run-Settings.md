@@ -42,8 +42,9 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`"case14.h5"`| loads the power system data 
- |`"case14.xlsx"`| loads the power system data 
+  |`"case14.h5"`| loads the power system data from package
+ |`"case14.xlsx"`| loads the power system data from package
+ |`"C:/case14.xlsx"`| loads the power system data from custom path 
 
 <br>
 </br>
