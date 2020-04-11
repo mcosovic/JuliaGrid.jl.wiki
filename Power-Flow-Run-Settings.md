@@ -16,6 +16,7 @@ runpf(DATA, METHOD) computes power flow problem
 runpf(DATA, METHOD, DISPLAY) shows results in the terminal
 runpf(DATA, METHOD, DISPLAY; MAX) sets the maximum number of iterations
 runpf(DATA, METHOD, DISPLAY; MAX, STOP) sets the stopping criteria
+runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE) sets the reactive power constraints
 runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE) sets the methods of solving
 runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE, SAVE) exports results
 ```
