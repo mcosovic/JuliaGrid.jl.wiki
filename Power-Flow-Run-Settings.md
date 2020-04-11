@@ -57,6 +57,33 @@ METHOD
  
 <br>
 </br>
+ DISPLAY
+
+  | Command | Description 
+  | --- | --- |
+  |`"main"`| shows main bus data display
+  |`"flow"`| shows power flow data display
+  |`"generator"`| shows generator data display
+
+<br>
+</br>
+ MAX
+
+  | Command | Description 
+  | --- | --- |
+  |`max = value`| specifies the maximum number of iterations for the AC power flow <br>  `default setting: 100`
+
+<br>
+</br>
+ STOP
+
+  | Command | Description 
+  | --- | --- |
+  |`stop = value`| specifies the stopping criteria for the AC power flow <br> `value = 0 or value = 1, default setting: 1.0e-8`
+
+
+<br>
+</br>
  REACTIVE
 
   | Command | Description 
@@ -65,22 +92,12 @@ METHOD
 
 <br>
 </br>
- MAX
+ SOLVE
 
   | Command | Description 
   | --- | --- |
-  |`max = value`| specifies the maximum number of iterations x for the AC power flow <br>  `value = x, default setting: 100`
-
-
-<br>
-</br>
- DISPLAY
-
-  | Command | Description 
-  | --- | --- |
-  |`"main"`| shows main bus data display
-  |`"flow"`| shows power flow data display
-  |`"generator"`| shows generator data display
+  |`solve = "mldivide"`| shows main bus data display
+  |`solve = "lu"`| shows power flow data display
 
 <br>
 </br>
