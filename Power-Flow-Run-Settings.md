@@ -100,7 +100,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`solve = "mldivide"`| mldivide linear system solver
+  |`solve = "mldivide"`| mldivide linear system solver: `default setting`
   |`solve = "lu"`| LU linear system solver
 
 <br>
