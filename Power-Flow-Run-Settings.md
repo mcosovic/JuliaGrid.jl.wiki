@@ -22,7 +22,7 @@ runpf(DATA, METHOD, DISPLAY; MAX, STOP, REACTIVE, SOLVE, SAVE) exports results
 
 ### Output:
 ```
-bus, branch, generator = runpf(...) returns results of the power flow analysis and DATA input
+bus, branch, generator = runpf(...) returns results of the power flow analysis
 ```
 
 ###  Examples:
