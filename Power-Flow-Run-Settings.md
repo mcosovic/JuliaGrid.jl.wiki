@@ -70,7 +70,6 @@ METHOD
 <br>
 
 ### Input Keyword Arguments:
-<br>
 </br>
  MAX
 
