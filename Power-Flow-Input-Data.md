@@ -1,6 +1,6 @@
-The default input data is located in the data directory as the **h5-file** or **xlsx-file**, with variables bus, generator, branch, and basePower. JuliaGrid is using the same data format as MATPOWER, with the exception of the first column in the branch data.
+The default input data is located in the data directory as the **h5-file** or **xlsx-file**, with variables `bus`, `generator`, `branch`, and `basePower`. JuliaGrid is using the same data format as MATPOWER, with the exception of the first column in the branch data.
 
-The minimum amount of information within an instance of the data structure required to run the module requires a bus and branch data. 
+The minimum amount of information within an instance of the data structure required to run the module requires a `bus` and `branch` data. 
 
 First, the system base power is defined in (MVA) using `basePower`, and in the following, we describe the structure of other variables involved in the input file. 
 
