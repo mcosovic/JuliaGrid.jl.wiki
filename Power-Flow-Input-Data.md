@@ -87,7 +87,7 @@ The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-
 
 | Case | Grid | Bus | Shunt | Generator | Branch | Transformer
 | --- | --- | --- | --- |--- |--- |--- |
-| 1 | branch number | positive integer 
+| case_ieee30 | transmission | 30, pv: 6, pq: 23 | 2
 | 2 | from bus number | positive integer 
 | 3 | to bus number | positive integer 
 | 4 | series parameter | resistance | per-unit 
