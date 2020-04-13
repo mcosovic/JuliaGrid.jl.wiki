@@ -87,17 +87,21 @@ The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-
 
 | Case | Grid | Buses | Shunts | Generators | Branches 
 | --- | --- | --- | --- |--- |--- |
+| case_ACTIVSg10k | transmission | 10000 | 281 | 2485 | 12706 
+| case_ACTIVSg70k | transmission | 70000 | 3477 | 10390 | 88207 
+| case_ACTIVSg2000 | transmission | 2000 | 149 | 544 | 3206 
 | case_ieee30 | transmission | 30 | 2 | 6 | 41 
-| 2 | from bus number | positive integer 
-| 3 | to bus number | positive integer 
-| 4 | series parameter | resistance | per-unit 
-| 5 | series parameter | reactance | per-unit 
-| 6 | charging parameter | susceptance | per-unit  
-| 7 | long term rate | power | MVA
-| 8 | short term rate | power | MVA
-| 9 | emergency rate | power | MVA 
-| 10 | transformer | turns ratio
-| 11 | transformer | shift angle | deg 
-| 12 | status| positive integer 
-| 13 | minimum voltage difference | angle | deg
-| 14 | maximum voltage difference | angle | deg
+| case3 | transmission | 3 | 0 | 1 | 3 
+| case5 | transmission | 5 | 0 | 5 | 6 
+| case5nptel | transmission | 5 | 0 | 1 | 7 
+| case6 | transmission | 6 | 0 | 2 | 7
+| case6wood | transmission | 6 | 0 | 3 | 11 
+| case9 | transmission | 9 | 0 | 3 | 9
+| case14 | transmission | 14 | 1 | 5 | 20
+| case14 | transmission | 14 | 1 | 5 | 20
+| case30 | transmission | 30 | 2 | 15 | 45
+| case47 | distribution | 47 | 4 | 5 | 46
+| case84 | distribution | 84 | 0 | 0 | 96
+| case118 | transmission | 118 | 14 | 54 | 186
+| case300 | transmission | 300 | 29 | 69 | 411
+| case1354pegase | transmission | 1354 | 1082 | 260 | 1991
