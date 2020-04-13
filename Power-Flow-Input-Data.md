@@ -1,6 +1,6 @@
 ### The Data Structure
 
-The JuliaGrid works with **h5** or **xlsx** extensions as an input file, with variables `bus`, `generator`, `branch`, and `basePower`. JuliaGrid is using the same data format as Matpower, with the exception of the first column in the `branch` data.
+The JuliaGrid works with **h5** or **xlsx** extensions as input files, with variables `bus`, `generator`, `branch`, and `basePower`. JuliaGrid is using the same data format as Matpower, with the exception of the first column in the `branch` data.
 
 The minimum amount of information within an instance of the data structure required to run the module requires a `bus` and `branch` data. 
 
@@ -81,6 +81,23 @@ The branch data structure:
 <br>
 </br>
 
-### Use Case
+### Use Cases
 
 The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-file**.
+
+| Column | Description | Type | Unit
+| --- | --- | --- | --- |
+| 1 | branch number | positive integer 
+| 2 | from bus number | positive integer 
+| 3 | to bus number | positive integer 
+| 4 | series parameter | resistance | per-unit 
+| 5 | series parameter | reactance | per-unit 
+| 6 | charging parameter | susceptance | per-unit  
+| 7 | long term rate | power | MVA
+| 8 | short term rate | power | MVA
+| 9 | emergency rate | power | MVA 
+| 10 | transformer | turns ratio
+| 11 | transformer | shift angle | deg 
+| 12 | status| positive integer 
+| 13 | minimum voltage difference | angle | deg
+| 14 | maximum voltage difference | angle | deg
