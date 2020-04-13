@@ -1,6 +1,6 @@
 The power flow settings should be given as input arguments of the function `runpf`. Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear, and the order of other inputs is arbitrary, as well as their appearance.
 
-### Syntax:
+### Syntax
 ```
 runpf(DATA, METHOD);
 runpf(DATA, METHOD, DISPLAY);
@@ -9,7 +9,7 @@ runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE);
 runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE, SAVE);
 ```
 
-### Description:
+### Description
 ```
 runpf(DATA, METHOD) computes power flow problem
 runpf(DATA, METHOD, DISPLAY) shows results in the terminal
@@ -18,12 +18,12 @@ runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE) sets the linear system solver
 runpf(DATA, METHOD, DISPLAY; ACCONTROL, SOLVE, SAVE) exports results
 ```
 
-### Output:
+### Output
 ```
 bus, branch, generator = runpf(...) returns results of the power flow analysis
 ```
 
-###  Examples:
+###  Examples
 ```
 runpf("case14.h5", "nr", "main", "flow", "generator");
 runpf("case14.xlsx", "nr", "main"; max = 10, stop = 1.0e-8);
@@ -33,7 +33,7 @@ runpf("case14.h5", "dc", "main"; solve = "lu", save = "D:/case14results.xlsx");
 
 <br>
 
-### Input Variable Number of Arguments:
+### Input Variable Number of Arguments
 </br>
 DATA
 
@@ -68,7 +68,7 @@ METHOD
  
 <br>
 
-### Input Keyword Arguments:
+### Input Keyword Arguments
 </br>
  ACCONTROL
 
