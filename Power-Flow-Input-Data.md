@@ -85,8 +85,8 @@ The branch data structure:
 
 The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-file**.
 
-| Column | Description | Type | Unit
-| --- | --- | --- | --- |
+| Case | Grid | Bus | Shunt | Generator | Branch | Transformer
+| --- | --- | --- | --- |--- |--- |--- |
 | 1 | branch number | positive integer 
 | 2 | from bus number | positive integer 
 | 3 | to bus number | positive integer 
