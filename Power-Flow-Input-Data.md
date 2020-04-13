@@ -98,7 +98,6 @@ The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-
 | case6wood | transmission | 6 | 0 | 3 | 11 
 | case9 | transmission | 9 | 0 | 3 | 9
 | case14 | transmission | 14 | 1 | 5 | 20
-| case14 | transmission | 14 | 1 | 5 | 20
 | case30 | transmission | 30 | 2 | 15 | 45
 | case47 | distribution | 47 | 4 | 5 | 46
 | case84 | distribution | 84 | 0 | 0 | 96
