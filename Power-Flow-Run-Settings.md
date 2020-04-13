@@ -93,8 +93,8 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`save = "path"`| saves results
-
+  |`save = "path/name.h5"`| saves results in the h5-file
+  |`save = "path/name.xlsx"`| saves results in the xlsx-file
 
 ### Flowchart
 The power flow flowchart depicts the algorithm process according to user settings.
