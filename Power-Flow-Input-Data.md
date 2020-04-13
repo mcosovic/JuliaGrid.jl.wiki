@@ -86,7 +86,7 @@ The branch data structure:
 The predefined cases are located in the `src/data` as the **h5-file** or **xlsx-file**.
 
 | Case | Grid | Buses | Shunts | Generators | Branches 
-| --- | ---: | --- | --- |--- |--- |
+| --- | --- | ---: | ---: |---: | ---: |
 | case_ACTIVSg10k | transmission | 10000 | 281 | 2485 | 12706 
 | case_ACTIVSg70k | transmission | 70000 | 3477 | 10390 | 88207 
 | case_ACTIVSg2000 | transmission | 2000 | 149 | 544 | 3206 
