@@ -55,9 +55,7 @@ DATA
 </br>
 SET
 
-  | Command | Description 
-  | --- | --- 
-|`pmuset = "all"`| all phasor measurements are in-service
-|`pmuset = ["redundancy " value]`| deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy<br> `default setting: maximum redundancy`
-|`pmuset = ["device" value]`| deploys phasor measurements according to the random selection of PMUs placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU <br> default setting: all PMUs are active`
- |`pmuset = ["Iij" value, "Dij" value, "Vi" value, "Ti" value ]`| deploys phasor measurements according to the random selection of measurement types, where measurement set contains current magnitude Iij, current angle Dij, voltage magnitude Vi and voltage angle measurements  <br> `default setting: all devices are active`
+  | Command 
+  | --- | 
+|`pmuset = "all"`<br> all phasor measurements are in-service
+
