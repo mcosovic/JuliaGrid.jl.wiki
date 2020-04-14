@@ -26,6 +26,7 @@ rungen("case14.h5"; pmuset = "all", legacyset = "all", pmuvariance = ["all" 1e-5
 rungen("case14.xlsx"; pmuset = "optimal")
 rungen("case14.xlsx"; pmuset = ["optimal" "Gurobi"])
 rungen("case14.xlsx"; pmuset = ["Iij" 5, "Vi" 2])
+rungen("case14.xlsx"; pmuset = ["Iij" 5, "Vi" 2], legacyset = ["Pij" 4, "Qi" 8])
 rungen("case14.h5"; legacyset = ["redundancy" 3.1], legacyvariance = ["all" 1e-4])
 ```
 
