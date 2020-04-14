@@ -55,7 +55,7 @@ DATA
 
 <br>
 </br>
-SET (Phasor Measurements)
+SET (phasor measurements)
 
   | Command / Description 
   | --- | 
@@ -64,3 +64,14 @@ SET (Phasor Measurements)
 |`pmuset = ["redundancy " value]` <br> deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy |
 |`pmuset = ["device" value]` <br> deploys phasor measurements according to the random selection of PMUs placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU |
  |`pmuset = ["Iij" value, "Dij" value, "Vi" value, "Ti" value]` <br> deploys phasor measurements according to the random selection of measurement types, where complete measurement set contains current magnitude Iij, current angle Dij, voltage magnitude Vi and voltage angle Ti measurements |
+
+<br>
+</br>
+SET (legacy measurements)
+
+  | Command / Description 
+  | --- | 
+|`legacyset = "all"` <br> all phasor measurements are in-service |
+|`legacyset = ["redundancy " value]` <br> deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy |
+ |`legacyset = ["Pij" value, "Qij" value, "Iij" value, "Pi" value, "Qi" value, "Vi" value,  "Ti" value]` <br> deploys phasor measurements according to the random selection of measurement types, where complete measurement set contains current magnitude Iij, current angle Dij, voltage magnitude Vi and voltage angle Ti measurements |
+
