@@ -1,17 +1,21 @@
-The function uses the AC power flow analysis to generate measurement values. The standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data and exports those in the **h5-file** or **xlsx-file**. The settings should be given as input arguments of the function `runmg`.
+The function uses the AC power flow analysis to generate measurement values. The standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data and exports those in **h5-file** or **xlsx-file**. The settings should be given as input arguments of the function `runmg`.
 
 Although the syntax is given in a certain order, for methodological reasons, only `DATA` must appear, and the order of other inputs is arbitrary, as well as their appearance.
 
-### Syntax:
+### Syntax
 ```
-rungen(DATA, LIMIT, ATTACH, SET)
-rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
+runmg(DATA) 
+runmg(DATA; ACCONTROL) 
+runmg(DATA; ACCONTROL, SET)
+runmg(DATA; ACCONTROL, SET, VARIANCE)
 ```
 
-### Description:
+### Description
 ```
-rungen(DATA, LIMIT, ATTACH, SET) defines the measurement set (active and inactive measurements)
-rungen(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values according to a given predefined variances
+runmg(DATA) computes AC power flow problem
+runmg(DATA; ACCONTROL) sets variables for the AC power flow
+runmg(DATA; ACCONTROL, SET) defines the measurement set (active and inactive)
+runmg(DATA; ACCONTROL, SET, VARIANCE) defines measurement values using predefined variances
 ```
 
 ### Output:
