@@ -20,21 +20,24 @@ runmg(DATA; ACCONTROL, SET, VARIANCE) defines measurement values using predefine
 runmg(DATA; ACCONTROL, SET, VARIANCE, SAVE) exports measurements and power system data
 ```
 
-### Examples:
+### Examples
 ```
 rungen("case14.h5"; pmuset = "all", legacyset = "all", pmuvariance = ["all" 1e-5], legacyvariance = ["all" 1e-4])
 rungen("case14.xlsx"; pmuset = "optimal", pmuvariance = ["random" 1e-5 1e-3])
 rungen("case14.h5"; legacyset = ["redundancy" 3.1], legacyvariance = ["all" 1e-4])
 ```
 
-### Input Arguments:
+<br>
 
+### Input Variable Number of Arguments
 </br>
 DATA
 
-  | Example| Description 
-  | --- | --- |
-  |`'ieee30_41'`| loads the power system data <br> (first input argument in the `rungen` function) 
+ | Example| Description 
+ | --- | --- |
+ |`"case14.h5"`| loads the power system data from the package
+ |`"case14.xlsx"`| loads the power system data from the package
+ |`"C:/case14.xlsx"`| loads the power system data from a custom path
 
 <br>
 </br>
