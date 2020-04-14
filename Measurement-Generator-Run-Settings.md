@@ -8,6 +8,7 @@ runmg(DATA)
 runmg(DATA; ACCONTROL) 
 runmg(DATA; ACCONTROL, SET)
 runmg(DATA; ACCONTROL, SET, VARIANCE)
+runmg(DATA; ACCONTROL, SET, VARIANCE, SAVE)
 ```
 
 ### Description
@@ -16,11 +17,7 @@ runmg(DATA) computes AC power flow problem
 runmg(DATA; ACCONTROL) sets variables for the AC power flow
 runmg(DATA; ACCONTROL, SET) defines the measurement set (active and inactive)
 runmg(DATA; ACCONTROL, SET, VARIANCE) defines measurement values using predefined variances
-```
-
-### Output:
-```
-[data] = rungen(...) returns the power system and measurement data
+runmg(DATA; ACCONTROL, SET, VARIANCE, SAVE) exports measurements and power system data
 ```
 
 ### Examples:
