@@ -55,7 +55,7 @@ DATA
 </br>
 SET
 
-  | Command 
+  | Command / Description 
   | --- | 
-|`pmuset = "all"`<br> all phasor measurements are in-service
-
+|`pmuset = "all"` <br> all phasor measurements are in-service |
+|`pmuset = "optimal"` <br> deploys phasor measurements according to the optimal PMU location, where the system is completely observable only by phasor measurements |
