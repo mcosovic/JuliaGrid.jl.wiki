@@ -22,8 +22,8 @@ runmg(DATA; ACCONTROL, SET, VARIANCE, SAVE) exports measurements and power syste
 
 ### Examples:
 ```
-rungen('ieee14_20', 'pmuOptimal', 'pmuUnique', 1e-12');
-rungen('ieee14_20', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
+rungen('case14.h5'; pmuset = "all", legacyset = "all", pmuvariance = ["all" 1e-5], legacyvariance = ["all" 1e-4])
+rungen('case14.xlsx'; pmuset = "optimal", legacyset = "all", pmuvariance = ["all" 1e-5], legacyvariance = ["all" 1e-4])
 ```
 
 ### Input Arguments:
