@@ -1,6 +1,6 @@
-The function uses the AC power flow analysis to generate measurement values. Standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data. The settings should be given as input arguments of the function `runmg`.
+The function uses the AC power flow analysis to generate measurement values. The standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data and exports those in the **h5-file** or **xlsx-file**. The settings should be given as input arguments of the function `runmg`.
 
-Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
+Although the syntax is given in a certain order, for methodological reasons, only `DATA` must appear, and the order of other inputs is arbitrary, as well as their appearance.
 
 ### Syntax:
 ```
