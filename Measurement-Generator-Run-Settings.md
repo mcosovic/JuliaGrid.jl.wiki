@@ -60,5 +60,5 @@ SET (Phasor Measurements)
 |`pmuset = "all"` <br> all phasor measurements are in-service |
 |`pmuset = ["optimal" solver]` <br> deploys phasor measurements according to the optimal PMU location using `"GLPK"` or `"Gurobi"` solver, where the system is completely observable only by phasor measurements, `default setting: "GLPK"` |
 |`pmuset = ["redundancy " value]` <br> deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy |
-|`pmuset = ["device" value]` <br> deploys phasor measurements according to the random selection of PMUs placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU, `default setting: all PMUs are active`|
+|`pmuset = ["device" value]` <br> deploys phasor measurements according to the random selection of PMUs placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU |
  |`pmuset = ["Iij" value, "Dij" value, "Vi" value, "Ti" value ]` <br> deploys phasor measurements according to the random selection of measurement types, where measurement set contains current magnitude Iij, current angle Dij, voltage magnitude Vi and voltage angle measurements, `default setting: all devices are active`|
