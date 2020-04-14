@@ -71,7 +71,7 @@ SET (legacy measurements)
 
   | Command / Description 
   | --- | 
-|`legacyset = "all"` <br> all phasor measurements are in-service |
-|`legacyset = ["redundancy " value]` <br> deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy |
- |`legacyset = ["Pij" value, "Qij" value, "Iij" value, "Pi" value, "Qi" value, "Vi" value,  "Ti" value]` <br> deploys phasor measurements according to the random selection of measurement types, where complete measurement set contains current magnitude Iij, current angle Dij, voltage magnitude Vi and voltage angle Ti measurements |
+|`legacyset = "all"` <br> all legacy measurements are in-service |
+|`legacyset = ["redundancy " value]` <br> deploys random selection of legacy measurements according the corresponding redundancy |
+ |`legacyset = ["Pij" value, "Qij" value, "Iij" value, "Pi" value, "Qi" value, "Vi" value]` <br> deploys legacy measurements according to the random selection of measurement types, where complete measurement set contains active power flow Pij, reactive power flow Qij, current magnitude Iij, active power injection Pi, reactive power injection Qi and voltage magnitude Vi measurements |
 
