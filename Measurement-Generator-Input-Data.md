@@ -1,1 +1,0 @@
-The function uses the input data in the form described earlier in the [power flow module](https://github.com/mcosovic/JuliaGrid/wiki/Power-Flow-Input-Data).
